@@ -1,7 +1,7 @@
 
 > **Пример реализации Page Object для автотестов**  
-Стек: TestNG, Selenium(appium)  
-Файлы: BaseTestAndroid.java, Instruments.java, ProfileScreen.java, TestProfile.java
+**Стек:** TestNG, Selenium(appium)  
+**Файлы:** BaseTestAndroid.java, Instruments.java, ProfileScreen.java, TestProfile.java
 
 **BaseTestAndroid** - класс с настройками от которого наследуются классы тестов  
 Используется WebDriver а не AndroidDriver из - за того что работаем с Appium Studio (стоит UIAuthomator1) а также планировались тесты для iOS  
