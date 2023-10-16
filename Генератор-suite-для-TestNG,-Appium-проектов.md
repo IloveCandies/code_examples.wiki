@@ -1,6 +1,6 @@
 > **Задача:** необходимо было написать скрипт который бы генерировал suite для различных устройств.  
 >**Стек:** jinja2, adb  
->**Файлы:** BaseTestAndroid.java, Instruments.java, ProfileScreen.java, TestProfile.java
+>**Файлы:** generate_suite.py
 
 Сам suite нужен для проектов со стеком TestNG, Maven Appium, в нем находится информация о для запуска конкретных тестов и device caps для appium driver.  
 Для генерации шаблона используется jinja2, для получения данных подключенного девайса adb.  
